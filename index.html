@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEFACAR | Estética Automotiva & Lava-Rápido</title>
+    
+    <!-- Fonte Google: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Ícones modernos (Lucide Icons) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- CSS Externo -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <!-- Menu Inferior Fixo (Celular) -->
+    <nav class="mobile-bottom-nav" aria-label="Menu inferior mobile">
+        <a href="#inicio" class="bottom-nav-item active">
+            <i data-lucide="home"></i>
+            <span>Início</span>
+        </a>
+        <a href="#servicos" class="bottom-nav-item">
+            <i data-lucide="sparkles"></i>
+            <span>Serviços</span>
+        </a>
+        <a href="#agendamento" class="bottom-nav-item item-destaque">
+            <div class="icon-circle">
+                <i data-lucide="calendar-check"></i>
+            </div>
+            <span>Agendar</span>
+        </a>
+        <a href="#contatos" class="bottom-nav-item">
+            <i data-lucide="phone-call"></i>
+            <span>Contatos</span>
+        </a>
+    </nav>
+
+    <main>
+        <!-- ================= SEÇÃO 1: INÍCIO (HERO) ================= -->
+        <section id="inicio" class="sec-container">
+            <div class="hero-wrapper">
+                <div class="hero-content">
+                    <div class="tech-badge">
+                        <span class="status-dot"></span>
+                        <span>AGENDA DIGITAL ONLINE • SÁBADO E DOMINGO (11H ÀS 17H)</span>
+                    </div>
+
+                    <h1>
+                        O Brilho e a Proteção que o <span>Seu Carro</span> Merece.
+                    </h1>
+
+                    <p>
+                        Lavagem técnica detalhada com cuidado automotivo de alto padrão. Escolha o porte do seu veículo, selecione o serviço e agende seu horário em segundos.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#agendamento" class="btn-primary-tech">
+                            <i data-lucide="calendar-check"></i>
+                            <span>Agendar Horário Agora</span>
+                        </a>
+                        <a href="#servicos" class="btn-secondary-tech">
+                            <span>Ver Serviços</span>
+                            <i data-lucide="chevron-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div class="metric-item">
+                            <strong>Sáb &amp; Dom</strong>
+                            <span>11:00 às 17:00</span>
+                        </div>
+                        <div class="metric-divider"></div>
+                        <div class="metric-item">
+                            <strong>+1.500</strong>
+                            <span>Carros Atendidos</span>
+                        </div>
+                        <div class="metric-divider"></div>
+                        <div class="metric-item">
+                            <strong>A partir de</strong>
+                            <span>R$ 20,00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vitrine Interativa de Limpeza e Brilho -->
+                <div class="img-principal" id="car-showcase">
+                    <div class="car-aura-blue"></div>
+                    <div class="car-aura-gold"></div>
+
+                    <div class="wash-stage" id="wash-stage">
+                        <img src="./assets/img/principal.png" alt="LEFACAR Estética Automotiva" class="hero-car-img car-base smart-img">
+
+                        <div class="car-clean-layer" id="car-clean-layer">
+                            <img src="./assets/img/principal.png" alt="" aria-hidden="true" class="hero-car-img car-shiny smart-img">
+                            
+                            <span class="sparkle-star s1">✦</span>
+                            <span class="sparkle-star s2">✦</span>
+                            <span class="sparkle-star s3">✦</span>
+                            <span class="sparkle-star s4">✦</span>
+                        </div>
+
+                        <div class="clean-beam" id="clean-beam">
+                            <div class="beam-trail"></div>
+                            <div class="beam-core"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO 2: SERVIÇOS ================= -->
+        <section id="servicos" class="sec-servicos">
+            <div class="servicos-container">
+                <div class="section-header">
+                    <span class="section-tag">TABELA DE SERVIÇOS</span>
+                    <h2>Nossos <span>Serviços</span></h2>
+                    <p>Selecione o porte do seu veículo abaixo para consultar os valores e escolher o serviço ideal.</p>
+                </div>
+
+                <!-- Filtro Interativo por Porte do Veículo -->
+                <div class="vehicle-selector" role="tablist" aria-label="Porte do veículo">
+                    <button type="button" class="vehicle-btn active" data-porte="hatch">
+                        <i data-lucide="car"></i>
+                        <span>Hatch</span>
+                    </button>
+                    <button type="button" class="vehicle-btn" data-porte="seda">
+                        <i data-lucide="car-front"></i>
+                        <span>Sedã</span>
+                    </button>
+                    <button type="button" class="vehicle-btn" data-porte="suv">
+                        <i data-lucide="shield"></i>
+                        <span>SUV</span>
+                    </button>
+                    <button type="button" class="vehicle-btn" data-porte="pickup">
+                        <i data-lucide="truck"></i>
+                        <span>Pickup</span>
+                    </button>
+                </div>
+
+                <!-- Grid de 3 Cards de Serviços -->
+                <div class="servicos-grid">
+                    <!-- Serviço 1: Ducha + Pretinho -->
+                    <article class="servico-card" data-service-id="ducha">
+                        <div class="card-body-top">
+                            <div class="card-top">
+                                <div class="servico-icon">
+                                    <i data-lucide="waves"></i>
+                                </div>
+                                <span class="tempo-badge">
+                                    <i data-lucide="clock"></i> <span class="tempo-texto">25 min</span>
+                                </span>
+                            </div>
+
+                            <h3>Ducha + Pretinho</h3>
+                            <p class="servico-desc">Ideal para tirar a poeira do dia a dia do Hatch e renovar o visual dos pneus.</p>
+
+                            <ul class="servico-lista">
+                                <li><i data-lucide="check"></i> Ducha externa de alta pressão</li>
+                                <li><i data-lucide="check"></i> Enxágue técnico sem manchas</li>
+                                <li><i data-lucide="check"></i> Aplicação de pretinho nos pneus</li>
+                            </ul>
+                        </div>
+
+                        <div class="card-bottom">
+                            <div class="preco-box">
+                                <span class="preco-label">Para <span class="porte-atual-label">Hatch</span></span>
+                                <strong class="preco-valor">R$ 20,00</strong>
+                            </div>
+                            <a href="#agendamento" class="btn-escolher-servico" data-service-key="ducha">
+                                <span>Agendar</span>
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Serviço 2: Lavagem Tradicional -->
+                    <article class="servico-card" data-service-id="tradicional">
+                        <div class="card-body-top">
+                            <div class="card-top">
+                                <div class="servico-icon">
+                                    <i data-lucide="droplets"></i>
+                                </div>
+                                <span class="tempo-badge">
+                                    <i data-lucide="clock"></i> <span class="tempo-texto">40 min</span>
+                                </span>
+                            </div>
+
+                            <h3>Lavagem Tradicional</h3>
+                            <p class="servico-desc">Limpeza completa interna e externa para Hatch com shampoo neutro.</p>
+
+                            <ul class="servico-lista">
+                                <li><i data-lucide="check"></i> Espuma ativa na lataria e rodas</li>
+                                <li><i data-lucide="check"></i> Aspiração interna e limpeza de painel</li>
+                                <li><i data-lucide="check"></i> Secagem com microfibra + pretinho</li>
+                            </ul>
+                        </div>
+
+                        <div class="card-bottom">
+                            <div class="preco-box">
+                                <span class="preco-label">Para <span class="porte-atual-label">Hatch</span></span>
+                                <strong class="preco-valor">R$ 50,00</strong>
+                            </div>
+                            <a href="#agendamento" class="btn-escolher-servico" data-service-key="tradicional">
+                                <span>Agendar</span>
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Serviço 3: Lavagem Tradicional + Cera (Destaque) -->
+                    <article class="servico-card card-destaque" data-service-id="tradicional_cera">
+                        <div class="selo-popular">MAIS PEDIDO</div>
+                        <div class="card-body-top">
+                            <div class="card-top">
+                                <div class="servico-icon icon-gold">
+                                    <i data-lucide="sparkles"></i>
+                                </div>
+                                <span class="tempo-badge">
+                                    <i data-lucide="clock"></i> <span class="tempo-texto">50 min</span>
+                                </span>
+                            </div>
+
+                            <h3>Lavagem Tradicional + Cera</h3>
+                            <p class="servico-desc">Todo o cuidado da lavagem tradicional para Hatch com cera protetora de alto brilho.</p>
+
+                            <ul class="servico-lista">
+                                <li><i data-lucide="check"></i> Lavagem Tradicional completa inclusa</li>
+                                <li><i data-lucide="check"></i> Aplicação de cera líquida protetora</li>
+                                <li><i data-lucide="check"></i> Brilho intenso e repelência à água</li>
+                            </ul>
+                        </div>
+
+                        <div class="card-bottom">
+                            <div class="preco-box">
+                                <span class="preco-label">Para <span class="porte-atual-label">Hatch</span></span>
+                                <strong class="preco-valor">R$ 70,00</strong>
+                            </div>
+                            <a href="#agendamento" class="btn-escolher-servico btn-destaque-cta" data-service-key="tradicional_cera">
+                                <span>Agendar</span>
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO 3: AGENDAMENTO ================= -->
+        <section id="agendamento" class="sec-agenda">
+            <div class="agenda-container">
+                <div class="section-header">
+                    <span class="section-tag tag-gold">RESERVA ONLINE</span>
+                    <h2>Agende seu <span>Horário</span></h2>
+                    <p>Sábado e Domingo • Das 11:00 às 17:00</p>
+                </div>
+
+                <form id="form-agendamento" class="agenda-card-simples" novalidate>
+                    <!-- Nome e Telefone -->
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label for="cliente-nome">Seu Nome *</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="user"></i>
+                                <input type="text" id="cliente-nome" name="nome" placeholder="Digite seu nome" required>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="cliente-whatsapp">Seu Telefone (WhatsApp) *</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="phone"></i>
+                                <input type="tel" id="cliente-whatsapp" name="whatsapp" placeholder="(11) 99999-9999" maxlength="15" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Porte do Veículo e Serviço -->
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label for="agenda-porte">Tipo / Porte do Veículo *</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="car"></i>
+                                <select id="agenda-porte" name="porte">
+                                    <option value="hatch">Hatch</option>
+                                    <option value="seda">Sedã</option>
+                                    <option value="suv">SUV</option>
+                                    <option value="pickup">Pickup</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="agenda-servico">Serviço *</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="sparkles"></i>
+                                <select id="agenda-servico" name="servico">
+                                    <option value="ducha">Ducha + Pretinho</option>
+                                    <option value="tradicional">Lavagem Tradicional</option>
+                                    <option value="tradicional_cera" selected>Lavagem Tradicional + Cera</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Data (Sábado e Domingo) -->
+                    <div class="field-section">
+                        <label class="sub-label">Escolha o Dia (Sábado ou Domingo)</label>
+                        <div class="datas-grid" id="datas-disponiveis"></div>
+                    </div>
+
+                    <!-- Horário (11:00 às 17:00) -->
+                    <div class="field-section">
+                        <label class="sub-label">Escolha o Horário (11:00 às 17:00)</label>
+                        <div class="horarios-grid" id="horarios-disponiveis"></div>
+                    </div>
+
+                    <!-- Valor Estimado (Oculto até preencher todos os campos) -->
+                    <div id="valor-bar-container" class="valor-bar hidden">
+                        <span id="agenda-valor-label">Valor total (Hatch):</span>
+                        <strong id="agenda-valor-estimado">R$ 70,00</strong>
+                    </div>
+
+                    <div id="agenda-feedback" class="agenda-feedback" role="alert"></div>
+
+                    <button type="submit" class="btn-confirmar-wpp">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.458 3.475 1.331 4.989L2 22l5.184-1.359a9.93 9.93 0 0 0 4.847 1.25h.004c5.515 0 9.969-4.454 9.969-9.969A9.937 9.937 0 0 0 19.08 4.92 9.91 9.91 0 0 0 12.031 2zm5.816 14.281c-.246.693-1.433 1.326-1.984 1.409-.506.076-1.147.108-1.85-.115-.426-.135-.974-.316-1.676-.619-2.948-1.273-4.873-4.242-5.02-4.438-.147-.196-1.198-1.594-1.198-3.041 0-1.447.758-2.159 1.027-2.453.269-.294.588-.368.784-.368.196 0 .392.002.563.01.181.009.423-.069.662.505.246.589.834 2.036.907 2.183.074.147.123.319.025.515-.098.196-.147.319-.294.49-.147.172-.309.383-.441.515-.147.147-.3.306-.129.6.172.294.763 1.258 1.638 2.038 1.125 1.003 2.073 1.314 2.367 1.461.294.147.466.123.638-.074.172-.196.736-.858.932-1.153.196-.294.392-.245.662-.147.27.098 1.717.81 2.011.957.294.147.49.221.563.343.074.123.074.711-.172 1.404z"/></svg>
+                        <span>Agendar pelo WhatsApp</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= ACESSO DISCRETO DO ADMINISTRADOR ================= -->
+    <button type="button" id="btn-toggle-admin" class="btn-admin-fab" aria-label="Acesso Administrativo" title="Área Administrativa">
+        <i data-lucide="shield"></i>
+        <span>Admin</span>
+    </button>
+
+    <!-- Modal Administrativo -->
+    <div id="admin-modal-overlay" class="admin-modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="admin-modal-titulo">
+        <div class="admin-modal-card">
+            <button type="button" id="btn-fechar-modal-admin" class="btn-modal-close" aria-label="Fechar janela">
+                <i data-lucide="x"></i>
+            </button>
+
+            <!-- Tela 1: Login Admin -->
+            <div id="admin-login-box">
+                <div class="admin-modal-header">
+                    <div class="admin-shield-icon">
+                        <i data-lucide="lock"></i>
+                    </div>
+                    <div>
+                        <h3 id="admin-modal-titulo">Área Administrativa</h3>
+                        <p>Acesso restrito para gestão de horários</p>
+                    </div>
+                </div>
+
+                <div class="admin-login-row">
+                    <input type="password" id="admin-senha-input" placeholder="Senha do administrador" autocomplete="off">
+                    <button type="button" id="btn-admin-entrar" class="btn-admin-primary">Entrar</button>
+                </div>
+                <p id="admin-login-erro" class="admin-erro-msg"></p>
+            </div>
+
+            <!-- Tela 2: Painel de Horários Reservados -->
+            <div id="admin-dashboard-box" class="hidden">
+                <div class="admin-dash-header">
+                    <div>
+                        <h3>Horários Reservados</h3>
+                        <span id="admin-contador-vagas" class="admin-badge-count">0 agendados</span>
+                    </div>
+                    <button type="button" id="btn-admin-sair" class="btn-admin-sair">
+                        <i data-lucide="log-out"></i>
+                        <span>Bloquear</span>
+                    </button>
+                </div>
+
+                <div id="admin-lista-agendamentos" class="admin-lista">
+                    <!-- Preenchido via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= FOOTER COM LOGO E REDES DA LOJA ================= -->
+    <footer id="contatos" class="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <a href="#inicio" class="footer-logo" aria-label="Voltar ao início LEFACAR">
+                    <img src="./assets/img/principal.jpg" alt="Logotipo LEFACAR" class="smart-img">
+                </a>
+
+                <p class="footer-tagline">Estética Automotiva &amp; Lava-Rápido • Atendimento Sábado e Domingo das 11:00 às 17:00</p>
+
+                <div class="redes-sociais footer-socials">
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn social-insta" aria-label="Instagram LEFACAR" title="Siga no Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn social-fb" aria-label="Facebook LEFACAR" title="Curta no Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+                    </a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn social-wpp" aria-label="WhatsApp LEFACAR" title="Chame no WhatsApp">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.458 3.475 1.331 4.989L2 22l5.184-1.359a9.93 9.93 0 0 0 4.847 1.25h.004c5.515 0 9.969-4.454 9.969-9.969A9.937 9.937 0 0 0 19.08 4.92 9.91 9.91 0 0 0 12.031 2zm5.816 14.281c-.246.693-1.433 1.326-1.984 1.409-.506.076-1.147.108-1.85-.115-.426-.135-.974-.316-1.676-.619-2.948-1.273-4.873-4.242-5.02-4.438-.147-.196-1.198-1.594-1.198-3.041 0-1.447.758-2.159 1.027-2.453.269-.294.588-.368.784-.368.196 0 .392.002.563.01.181.009.423-.069.662.505.246.589.834 2.036.907 2.183.074.147.123.319.025.515-.098.196-.147.319-.294.49-.147.172-.309.383-.441.515-.147.147-.3.306-.129.6.172.294.763 1.258 1.638 2.038 1.125 1.003 2.073 1.314 2.367 1.461.294.147.466.123.638-.074.172-.196.736-.858.932-1.153.196-.294.392-.245.662-.147.27.098 1.717.81 2.011.957.294.147.49.221.563.343.074.123.074.711-.172 1.404z"/></svg>
+                        <span class="wpp-pulse"></span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <p class="footer-copy">
+                &copy; 2026 LEFACAR. Todos os direitos reservados.
+            </p>
+
+            <!-- Créditos discretos do desenvolvedor (cor apenas nos ícones) -->
+            <div class="footer-dev">
+                <span>Desenvolvido por <strong>Global Tech Web</strong></span>
+                <div class="footer-dev-links">
+                    <a href="https://www.instagram.com/global_tech_web/" target="_blank" rel="noopener noreferrer" class="dev-insta" aria-label="Instagram do Desenvolvedor">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="url(#insta-dev-grad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="insta-dev-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#f09433"/>
+                                    <stop offset="25%" stop-color="#e6683c"/>
+                                    <stop offset="50%" stop-color="#dc2743"/>
+                                    <stop offset="75%" stop-color="#cc2366"/>
+                                    <stop offset="100%" stop-color="#bc1888"/>
+                                </linearGradient>
+                            </defs>
+                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                        </svg>
+                        <span>@Global_Tech_Web</span>
+                    </a>
+                    <a href="https://wa.me/5511948791705" target="_blank" rel="noopener noreferrer" class="dev-wpp" aria-label="WhatsApp do Desenvolvedor">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.458 3.475 1.331 4.989L2 22l5.184-1.359a9.93 9.93 0 0 0 4.847 1.25h.004c5.515 0 9.969-4.454 9.969-9.969A9.937 9.937 0 0 0 19.08 4.92 9.91 9.91 0 0 0 12.031 2zm5.816 14.281c-.246.693-1.433 1.326-1.984 1.409-.506.076-1.147.108-1.85-.115-.426-.135-.974-.316-1.676-.619-2.948-1.273-4.873-4.242-5.02-4.438-.147-.196-1.198-1.594-1.198-3.041 0-1.447.758-2.159 1.027-2.453.269-.294.588-.368.784-.368.196 0 .392.002.563.01.181.009.423-.069.662.505.246.589.834 2.036.907 2.183.074.147.123.319.025.515-.098.196-.147.319-.294.49-.147.172-.309.383-.441.515-.147.147-.3.306-.129.6.172.294.763 1.258 1.638 2.038 1.125 1.003 2.073 1.314 2.367 1.461.294.147.466.123.638-.074.172-.196.736-.858.932-1.153.196-.294.392-.245.662-.147.27.098 1.717.81 2.011.957.294.147.49.221.563.343.074.123.074.711-.172 1.404z"/>
+                        </svg>
+                        <span>(11) 94879-1705</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Externo -->
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
